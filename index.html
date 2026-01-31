@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fluent Wait Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        h2 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        button {
+            background: #4CAF50;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            font-size: 16px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        button:hover {
+            background: #45a049;
+        }
+
+        #hiddenText {
+            display: none;
+            margin-top: 30px;
+            color: #2e7d32;
+            font-weight: bold;
+            font-size: 18px;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+        }
+
+        #hiddenText.show {
+            display: block;
+            opacity: 1;
+        }
+    </style>
+    <script>
+        function showTextAfterDelay() {
+            setTimeout(function() {
+                document.getElementById("hiddenText").classList.add("show");
+            }, 5000);
+        }
+    </script>
+</head>
+<body>
+    <h2>✨ Fluent Wait Demo ✨</h2>
+    <button onclick="showTextAfterDelay()">Click Me to Show Text</button>
+    <div id="hiddenText">Hello! I appeared after a delay 🎉</div>
+</body>
+</html>
